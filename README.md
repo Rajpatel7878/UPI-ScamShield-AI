@@ -16,6 +16,8 @@
 
 ---
 
+##Live Website: https://upi-scam-shield-ai.vercel.app/
+
 ## 🚨 The Problem
 
 UPI has made digital payments incredibly convenient, but it has also created opportunities for fraudsters to exploit people's trust.
@@ -381,7 +383,15 @@ Never share your UPI PIN or OTP with anyone.
 
 All build verification commands pass:
 
-| Check | Command | Result | Status ||---|---|---|---|| Android Kotlin compilation | `./gradlew :app:compileDebugKotlin` | BUILD SUCCESSFUL | Verified || KSP compilation | `./gradlew :app:kspDebugKotlin` | BUILD SUCCESSFUL | Verified || Unit tests | `./gradlew testDebugUnitTest` | 37 tests pass | Verified || Assemble debug APK | `./gradlew :app:assembleDebug` | BUILD SUCCESSFUL | Verified || Lint debug | `./gradlew lintDebug` | passes (warnings only) | Verified || npm build | `npm run build` | Passed | Verified || npm lint | `npm run lint` | 0 errors | Verified |
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Android Kotlin compilation | `./gradlew :app:compileDebugKotlin` | BUILD SUCCESSFUL | Verified |
+| KSP compilation | `./gradlew :app:kspDebugKotlin` | BUILD SUCCESSFUL | Verified |
+| Unit tests | `./gradlew testDebugUnitTest` | 37 tests pass | Verified |
+| Assemble debug APK | `./gradlew :app:assembleDebug` | BUILD SUCCESSFUL | Verified |
+| Lint debug | `./gradlew lintDebug` | passes (warnings only) | Verified |
+| npm build | `npm run build` | Passed | Verified |
+| npm lint | `npm run lint` | 0 errors | Verified |
 
 ### Phase 7 Features Implemented
 
